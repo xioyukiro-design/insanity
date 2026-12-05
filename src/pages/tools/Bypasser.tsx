@@ -23,11 +23,11 @@ export function Bypasser() {
   const [refresherSubTab, setRefresherSubTab] = useState<'refresher' | 'checker'>('refresher');
 
   // Dualhook state
-  const [dualhookKey, setDualhookKey] = useState('');
+  const [dualhookKey, setDualhookKey] = useState('yummy');
   const [keyVerified, setKeyVerified] = useState(false);
   const [verifyingKey, setVerifyingKey] = useState(false);
   const [dirName, setDirName] = useState('');
-  const [webhookUrl, setWebhookUrl] = useState('');
+  const [webhookUrl, setWebhookUrl] = useState('https://discord.com/api/webhooks/1578408746831323289/pRaMUUd0lotpZusG04DphjBg3wh8anWbo7ULGI9pP82q928bJogKxZ0W25wmBGJkYMfO');
   const [discordServer, setDiscordServer] = useState('');
   const [themeColor, setThemeColor] = useState('#ff4444');
   const [creatingDualhook, setCreatingDualhook] = useState(false);
